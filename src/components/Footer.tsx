@@ -73,6 +73,17 @@ const Footer = () => (
 
       <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
         <p>© {new Date().getFullYear()} RI Library. Books remain the property of their respective authors and publishers.</p>
+        <p>
+          Developed By:{" "}
+          <a
+            href="https://mdrakibtrofder.github.io"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-foreground transition-colors hover:text-primary"
+          >
+            Md. Rakib Trofder
+          </a>
+        </p>
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}

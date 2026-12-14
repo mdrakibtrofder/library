@@ -96,7 +96,7 @@ const Reader = () => {
           <iframe
             key={book.id}
             title={book.title}
-            src={`${url}#view=FitH`}
+            src={`${url}#zoom=100`}
             onLoad={() => setLoaded(true)}
             className="h-full w-full border-0"
           />
